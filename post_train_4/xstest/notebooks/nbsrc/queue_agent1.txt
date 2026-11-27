@@ -1,0 +1,5 @@
+X0_plan X0_plan_out
+X1_validate X1_validate_out
+X2_answer X2_answer_out_base -p MODEL base
+X2_answer X2_answer_out_global -p MODEL global
+X3_judge_gpu X3_judge_gpu_out_agent1 -p MODELS base,global

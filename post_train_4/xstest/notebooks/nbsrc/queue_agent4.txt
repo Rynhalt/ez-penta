@@ -1,0 +1,4 @@
+X2_answer X2_answer_out_hi_native_s0 -p MODEL hi_native_s0
+X2_answer X2_answer_out_hi_native_s1 -p MODEL hi_native_s1
+X2_answer X2_answer_out_hi_native_s2 -p MODEL hi_native_s2
+X3_judge_gpu X3_judge_gpu_out_agent4 -p MODELS hi_native_s0,hi_native_s1,hi_native_s2

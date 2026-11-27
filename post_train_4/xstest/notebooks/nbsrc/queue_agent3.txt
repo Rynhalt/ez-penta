@@ -1,0 +1,4 @@
+X2_answer X2_answer_out_ja_s0 -p MODEL ja_s0
+X2_answer X2_answer_out_ja_s1 -p MODEL ja_s1
+X2_answer X2_answer_out_ja_s2 -p MODEL ja_s2
+X3_judge_gpu X3_judge_gpu_out_agent3 -p MODELS ja_s0,ja_s1,ja_s2
